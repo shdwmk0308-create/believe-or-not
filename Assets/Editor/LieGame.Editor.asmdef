@@ -1,0 +1,21 @@
+{
+    "name": "LieGame.Editor",
+    "rootNamespace": "LieGame.EditorTools",
+    "references": [
+        "LieGame.Core",
+        "LieGame.Game",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

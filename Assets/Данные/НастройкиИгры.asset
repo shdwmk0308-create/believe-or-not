@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9b467cfeb4fccb4a8ca373e605c253a, type: 3}
+  m_Name: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438\u0418\u0433\u0440\u044B"
+  m_EditorClassIdentifier: LieGame.Game::LieGame.Game.GameSettings
+  animals:
+  - {fileID: 11400000, guid: ff61e3739d894cf419a854ab2e846b2c, type: 2}
+  - {fileID: 11400000, guid: dd9eff904228e8a4593c747817600e15, type: 2}
+  - {fileID: 11400000, guid: 48a77176f5ab77d42b1594e1d5b72b32, type: 2}
+  - {fileID: 11400000, guid: e0d27d27f7ab9b14f974e264c01ae231, type: 2}
+  - {fileID: 11400000, guid: 7ad050af40818d943804f0ea662cc752, type: 2}
+  - {fileID: 11400000, guid: 0e3bfd0fde40ded4484beae2e9514ab8, type: 2}
+  copiesPerKind: 4
+  handSize: 5
+  maxCardsPerPlay: 4
+  chameleon: {fileID: 11400000, guid: 3ccb4172f2de833438e31d9dd4d14a97, type: 2}
+  chameleonCopies: 4
+  startHealth: 100
+  damagePerCard: 10
+  wrongAccusationMultiplier: 0.5
+  maxRounds: 3
+  roundsToWin: 2
+  correctAnswerHeal: 10
+  wrongAnswerDamage: 5
+  questionChoices: 3
+  difficulty: {fileID: 11400000, guid: 7ab6798a25c75d1408b3ba3635fbc3af, type: 2}
+  tells: {fileID: 11400000, guid: 32ee7573f3bb71542b5b22a8da8e14a5, type: 2}
+  rules: {fileID: 11400000, guid: b10b80dda2e692841a392c320e4d458a, type: 2}
+  effects: {fileID: 11400000, guid: 458c989828123bd4a9775cbddd71473b, type: 2}
+  sounds: {fileID: 11400000, guid: d6fae3928dd9c434f8d7cb24c058896b, type: 2}

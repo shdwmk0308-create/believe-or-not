@@ -1,0 +1,532 @@
+{
+    "items": [
+        {
+            "text": {
+                "ru": "Ты любишь животных?",
+                "en": "Do you like animals?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не знаю",
+                    "en": "I don't know",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Какой у меня любимый автор?",
+                "en": "Who's my favourite author?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Диккенс",
+                    "en": "Dickens",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Толстой",
+                    "en": "Tolstoy",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Достоевский",
+                    "en": "Dostoevsky",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": 0,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Какой у меня любимый цветок?",
+                "en": "What's my favourite flower?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Незабудки",
+                    "en": "Forget-me-nots",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Розы",
+                    "en": "Roses",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Ромашки",
+                    "en": "Daisies",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": 0,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "А какой мой любимый роман?",
+                "en": "And what's my favourite novel?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "«Большие надежды»",
+                    "en": "Great Expectations",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "«Война и мир»",
+                    "en": "War and Peace",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "«Преступление и наказание»",
+                    "en": "Crime and Punishment",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": 0,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты умеешь хранить секреты?",
+                "en": "Can you keep a secret?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не знаю",
+                    "en": "I don't know",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты когда-нибудь врал своим друзьям?",
+                "en": "Have you ever lied to your friends?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не помню",
+                    "en": "I don't remember",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты веришь в судьбу?",
+                "en": "Do you believe in fate?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не знаю",
+                    "en": "I don't know",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь свою школу?",
+                "en": "Do you remember your school?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не уверен",
+                    "en": "Not sure",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "У тебя была лучшая подруга?",
+                "en": "Did you have a best friend?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не помню",
+                    "en": "I don't remember",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты когда-нибудь влюблялся?",
+                "en": "Have you ever been in love?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не помню",
+                    "en": "I don't remember",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь, кому дарил первые цветы?",
+                "en": "Do you remember who you gave your first flowers to?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не уверен",
+                    "en": "Not sure",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь, что любил читать?",
+                "en": "Do you remember what you liked to read?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не уверен",
+                    "en": "Not sure",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты когда-нибудь не сдерживал обещания?",
+                "en": "Have you ever broken a promise?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не помню",
+                    "en": "I don't remember",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь меня?",
+                "en": "Do you remember me?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не уверен",
+                    "en": "Not sure",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты веришь, что люди могут быть вместе навсегда?",
+                "en": "Do you believe people can be together forever?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не знаю",
+                    "en": "I don't know",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Если бы тебе дали возможность всё повторить, ты бы согласился?",
+                "en": "If you were given the chance to do it all again, would you?",
+                "isPlaceholder": false
+            },
+            "options": [
+                {
+                    "ru": "Да",
+                    "en": "Yes",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Нет",
+                    "en": "No",
+                    "isPlaceholder": true
+                },
+                {
+                    "ru": "Не знаю",
+                    "en": "I don't know",
+                    "isPlaceholder": true
+                }
+            ],
+            "correct": -1,
+            "comment": {
+                "ru": "",
+                "en": "",
+                "isPlaceholder": false
+            },
+            "trustOnCorrect": 12,
+            "trustOnWrong": -15,
+            "personal": false
+        }
+    ]
+}

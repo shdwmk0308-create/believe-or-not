@@ -1,0 +1,24 @@
+{
+    "items": [
+        {
+            "ru": "Я помню школу. Помню длинные коридоры. Помню последний этаж, ветер и то как ты почему-то сняла обувь.",
+            "en": "I remember the school. I remember the long corridors. I remember the top floor, the wind, and how for some reason you took off your shoes.",
+            "isPlaceholder": false
+        },
+        {
+            "ru": "Помню, что позвал тебя по имени. Помню, что очень торопился.",
+            "en": "I remember calling you by your name. I remember being in a terrible hurry.",
+            "isPlaceholder": false
+        },
+        {
+            "ru": "Я помню белое небо. Помню холодный воздух и тишину, которая наступила после. Я помню, что ты была рядом. Но каждый раз когда я пытался вспомнить твое лицо…",
+            "en": "I remember the white sky. I remember the cold air and the silence that came after. I remember that you were beside me. But every time I tried to remember your face…",
+            "isPlaceholder": false
+        },
+        {
+            "ru": "В моей памяти не возникло ни единого образа.",
+            "en": "Not a single image came to my mind.",
+            "isPlaceholder": false
+        }
+    ]
+}

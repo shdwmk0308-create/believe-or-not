@@ -1,0 +1,139 @@
+{
+  "gameStart": [
+    {"ru":"Ну что, сыграем?","en":"So… shall we play?","isPlaceholder":true},
+    {"ru":"Посмотрим, умеешь ли ты врать.","en":"Let's see if you still know how to lie.","isPlaceholder":true},
+    {"ru":"Только чур не жульничать!","en":"No cheating, okay? I'll know.","isPlaceholder":true}
+  ],
+  "believes": [
+    {"ru":"Верю.","en":"I believe you.","isPlaceholder":true},
+    {"ru":"Ладно, поверю.","en":"Fine. I'll believe you.","isPlaceholder":true},
+    {"ru":"Хм… похоже на правду.","en":"Hm… that sounds like the truth.","isPlaceholder":true},
+    {"ru":"Верю. Пока что.","en":"I believe you. For now.","isPlaceholder":true},
+    {"ru":"Звучит честно. Принимаю.","en":"That sounds honest. I'll take it.","isPlaceholder":true}
+  ],
+  "disbelieves": [
+    {"ru":"Не верю!","en":"I don't believe you!","isPlaceholder":true},
+    {"ru":"Врёшь ведь.","en":"You're lying, aren't you?","isPlaceholder":true},
+    {"ru":"Меня не проведёшь.","en":"You can't fool me.","isPlaceholder":true},
+    {"ru":"Ну уж нет, не верю.","en":"Oh no. Not buying it.","isPlaceholder":true},
+    {"ru":"Слишком гладко. Не верю.","en":"Too smooth. I don't believe it.","isPlaceholder":true}
+  ],
+  "caughtLying": [
+    {"ru":"Ой… попалась.","en":"Oh… you caught me.","isPlaceholder":true},
+    {"ru":"Откуда ты знаешь?!","en":"How did you know?!","isPlaceholder":true},
+    {"ru":"Ну вот, раскусили.","en":"Well. Seen right through.","isPlaceholder":true}
+  ],
+  "guessedRight": [
+    {"ru":"Я так и знала!","en":"I knew it!","isPlaceholder":true},
+    {"ru":"Ха, угадала!","en":"Ha! Got you.","isPlaceholder":true},
+    {"ru":"Меня не обманешь.","en":"You can't trick me.","isPlaceholder":true}
+  ],
+  "guessedWrong": [
+    {"ru":"Эх, промахнулась.","en":"Oh… I missed.","isPlaceholder":true},
+    {"ru":"Не может быть…","en":"That can't be…","isPlaceholder":true},
+    {"ru":"В следующий раз угадаю.","en":"I'll get it next time.","isPlaceholder":true}
+  ],
+  "claimThreeCards": [
+    {"ru":"Целых три? Смело.","en":"Three of them? Bold.","isPlaceholder":true},
+    {"ru":"Три сразу? Ну-ну…","en":"Three at once? Well, well…","isPlaceholder":true},
+    {"ru":"Три одинаковых? Как удобно.","en":"Three of a kind? How convenient.","isPlaceholder":true},
+    {"ru":"Три карты… Ты точно уверен?","en":"Three cards… Are you sure?","isPlaceholder":true}
+  ],
+  "claimFourCards": [
+    {"ru":"Четыре?! Серьёзно?","en":"Four?! Seriously?","isPlaceholder":true},
+    {"ru":"Все четыре разом? Не верится…","en":"All four at once? Hard to believe…","isPlaceholder":true},
+    {"ru":"Целых четыре? Это уже наглость.","en":"Four whole cards? Now that's just cheeky.","isPlaceholder":true},
+    {"ru":"Четыре одинаковых… Какая удача, правда?","en":"Four of a kind… What luck, right?","isPlaceholder":true}
+  ],
+  "tookDamage": [
+    {"ru":"Ай… Это было больно.","en":"Ow… That hurt.","isPlaceholder":true},
+    {"ru":"Ладно, поймал. Не радуйся раньше времени.","en":"Fine, you caught me. Don't celebrate yet.","isPlaceholder":true},
+    {"ru":"Ну вот… Ещё и сердце колет.","en":"There… and now my heart aches too.","isPlaceholder":true},
+    {"ru":"Не смотри так. Я просто неудачно соврала.","en":"Don't look at me like that. I just lied badly.","isPlaceholder":true}
+  ],
+  "dealtDamage": [
+    {"ru":"Попался.","en":"Gotcha.","isPlaceholder":true},
+    {"ru":"Я же говорила, ты прикусываешь губу.","en":"I told you. You bite your lip.","isPlaceholder":true},
+    {"ru":"Больно? Мне тоже было, когда ты уехал.","en":"Does it hurt? It hurt me too, when you left.","isPlaceholder":true},
+    {"ru":"Ещё немного — и раунд мой.","en":"A little more, and this round is mine.","isPlaceholder":true}
+  ],
+  "roundWon": [
+    {"ru":"Этот раунд мой.","en":"This round is mine.","isPlaceholder":true},
+    {"ru":"Как в детстве: ты опять проиграл.","en":"Just like when we were kids: you lost again.","isPlaceholder":true},
+    {"ru":"Не грусти. Ещё отыграешься… может быть.","en":"Don't be sad. You'll win one back… maybe.","isPlaceholder":true}
+  ],
+  "roundLost": [
+    {"ru":"Ладно, этот раунд твой.","en":"All right, this round is yours.","isPlaceholder":true},
+    {"ru":"Хм. Ты стал внимательнее.","en":"Hm. You've become more careful.","isPlaceholder":true},
+    {"ru":"Не зазнавайся, это только один раунд.","en":"Don't get cocky. It's only one round.","isPlaceholder":true}
+  ],
+  "matchWon": [
+    {"ru":"Я выиграла. Значит, вспоминать пока нечего.","en":"I won. So there's nothing to remember yet.","isPlaceholder":true},
+    {"ru":"Снова проиграл. Как тогда, на веранде.","en":"You lost again. Just like back then, on the porch.","isPlaceholder":true},
+    {"ru":"Сегодня без историй. Приходи ещё.","en":"No stories today. Come back again.","isPlaceholder":true}
+  ],
+  "matchLost": [
+    {"ru":"Ты выиграл… Ну что ж, уговор есть уговор.","en":"You won… Well, a deal is a deal.","isPlaceholder":true},
+    {"ru":"Ладно, твоя взяла. Слушай внимательно.","en":"Fine, you win. Listen closely.","isPlaceholder":true},
+    {"ru":"Победил. Значит, заслужил немного правды.","en":"You won. So you've earned a little truth.","isPlaceholder":true}
+  ],
+  "correctAnswer": [
+    {"ru":"Помнишь… Это приятно.","en":"You remember… That's nice.","isPlaceholder":true},
+    {"ru":"Надо же, не всё забыл.","en":"Well. You haven't forgotten everything.","isPlaceholder":true},
+    {"ru":"Правильно. Я рада.","en":"That's right. I'm glad.","isPlaceholder":true}
+  ],
+  "wrongAnswer": [
+    {"ru":"Нет. Совсем не так.","en":"No. Not like that at all.","isPlaceholder":true},
+    {"ru":"Эх ты… Неправильно.","en":"Oh, you… That's wrong.","isPlaceholder":true},
+    {"ru":"Не угадал. Обидно.","en":"Wrong guess. That stings.","isPlaceholder":true}
+  ],
+  "girlClaim": [
+    {"ru":"Это {0}.","en":"It's {0}.","isPlaceholder":true},
+    {"ru":"Кладу {0}.","en":"Laying down {0}.","isPlaceholder":true},
+    {"ru":"{0}. Веришь?","en":"{0}. Believe me?","isPlaceholder":true}
+  ],
+  "roundTwoStart": [
+    {"ru":"Я начинаю тебя понимать…","en":"I'm starting to understand you…","isPlaceholder":true},
+    {"ru":"Второй раунд. Теперь я знаю, куда ты смотришь, когда врёшь.","en":"Round two. Now I know where you look when you lie.","isPlaceholder":true},
+    {"ru":"Ты всё так же прикусываешь губу. Я заметила.","en":"You still bite your lip. I noticed.","isPlaceholder":true},
+    {"ru":"Разогрелись. Дальше будет труднее.","en":"We've warmed up. It gets harder from here.","isPlaceholder":true}
+  ],
+  "roundThreeStart": [
+    {"ru":"Третий раунд. Я вижу тебя насквозь.","en":"Round three. I can see right through you.","isPlaceholder":true},
+    {"ru":"Теперь не спрячешься. Я помню каждую твою привычку.","en":"You can't hide now. I remember every one of your habits.","isPlaceholder":true},
+    {"ru":"Ты такой же, как тогда. Это тебя и выдаёт.","en":"You're the same as you were back then. That's what gives you away.","isPlaceholder":true},
+    {"ru":"Последний раунд. Посмотри мне в глаза и соври, если сможешь.","en":"Last round. Look me in the eye and lie, if you can.","isPlaceholder":true}
+  ],
+  "trustUp": [
+    {"ru":"Знаешь… кажется, я снова могу тебе доверять.","en":"You know… I think I can trust you again.","isPlaceholder":true},
+    {"ru":"С тобой становится спокойнее.","en":"It's getting easier around you.","isPlaceholder":true},
+    {"ru":"Вот таким я тебя и помню.","en":"That's the you I remember.","isPlaceholder":true},
+    {"ru":"Ладно. Ещё немного — и я поверю тебе по-настоящему.","en":"All right. A little more, and I'll really believe you.","isPlaceholder":true}
+  ],
+  "trustDown": [
+    {"ru":"Я думала, ты стал честнее.","en":"I thought you'd become more honest.","isPlaceholder":true},
+    {"ru":"Опять. Мне от этого грустно.","en":"Again. It makes me sad.","isPlaceholder":true},
+    {"ru":"Теперь каждое твоё слово придётся проверять.","en":"Now I'll have to check every word you say.","isPlaceholder":true},
+    {"ru":"Ты всё больше похож на того, кто уехал не попрощавшись.","en":"You look more and more like the one who left without saying goodbye.","isPlaceholder":true}
+  ],
+  "noticedCardCount": [
+    {"ru":"Опять столько карт? Не верю.","en":"That many cards again? I don't believe you.","isPlaceholder":true},
+    {"ru":"Ты всегда столько выкладываешь, когда врёшь.","en":"You always play that many when you lie.","isPlaceholder":true},
+    {"ru":"Слишком много карт для правды.","en":"Too many cards to be the truth.","isPlaceholder":true}
+  ],
+  "noticedDecisionTime": [
+    {"ru":"Ты слишком долго думал.","en":"You thought about it too long.","isPlaceholder":true},
+    {"ru":"Долго выбирал. Не верю.","en":"You took your time. I don't believe you.","isPlaceholder":true},
+    {"ru":"Так долго правду не выбирают.","en":"Nobody takes that long to tell the truth.","isPlaceholder":true}
+  ],
+  "noticedSelectionChanges": [
+    {"ru":"Ты перебирал карты. Не верю.","en":"You kept swapping cards. I don't believe you.","isPlaceholder":true},
+    {"ru":"Передумал пару раз? Подозрительно.","en":"Changed your mind a few times? Suspicious.","isPlaceholder":true},
+    {"ru":"Слишком долго перекладывал карты.","en":"You shuffled those cards around too much.","isPlaceholder":true}
+  ],
+  "noticedRepeatedKind": [
+    {"ru":"Опять этот вид? Не верю.","en":"That kind again? I don't believe you.","isPlaceholder":true},
+    {"ru":"Этот вид уже был. Подозрительно.","en":"We just had that kind. Suspicious.","isPlaceholder":true},
+    {"ru":"Ты повторяешься.","en":"You're repeating yourself.","isPlaceholder":true}
+  ]
+}

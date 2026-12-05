@@ -1,0 +1,684 @@
+{
+    "items": [
+        {
+            "id": "playerTurn",
+            "text": {
+                "ru": "Твой ход",
+                "en": "Your turn",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "girlTurn",
+            "text": {
+                "ru": "Её ход",
+                "en": "Her turn",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "roundStart",
+            "text": {
+                "ru": "Раунд {0}",
+                "en": "Round {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "roundIndicator",
+            "text": {
+                "ru": "Раунд {0} / {1}",
+                "en": "Round {0} / {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "playerRoundWin",
+            "text": {
+                "ru": "Раунд за тобой",
+                "en": "The round is yours",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "girlRoundWin",
+            "text": {
+                "ru": "Раунд за ней",
+                "en": "The round is hers",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "roundDraw",
+            "text": {
+                "ru": "Ничья — раунд переигрывается",
+                "en": "A draw — the round starts over",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "defeatTitle",
+            "text": {
+                "ru": "Поражение\nОна выиграла матч {0} : {1}",
+                "en": "Defeat\nShe won the match {0} : {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "restartButton",
+            "text": {
+                "ru": "Заново",
+                "en": "Play again",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "nextButton",
+            "text": {
+                "ru": "Дальше",
+                "en": "Next",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "dragHint",
+            "text": {
+                "ru": "Перетащи карты на стол",
+                "en": "Drag cards onto the table",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "selectionCounter",
+            "text": {
+                "ru": "На столе: {0} / {1}",
+                "en": "On the table: {0} / {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "playButton",
+            "text": {
+                "ru": "Выложить",
+                "en": "Play",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "cancelSelectionButton",
+            "text": {
+                "ru": "Забрать карты",
+                "en": "Take back",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "discardSetButton",
+            "text": {
+                "ru": "Сбросить 4 × {0}",
+                "en": "Discard 4 × {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "discardSetCaption",
+            "text": {
+                "ru": "Сброс: {0}",
+                "en": "Discarded: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "claimTitle",
+            "text": {
+                "ru": "Назови карту:",
+                "en": "Name the card:",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "backButton",
+            "text": {
+                "ru": "Назад",
+                "en": "Back",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "claimFormat",
+            "text": {
+                "ru": "{0} × {1}",
+                "en": "{0} × {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "verdictTitle",
+            "text": {
+                "ru": "Веришь?",
+                "en": "Do you believe her?",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "believeButton",
+            "text": {
+                "ru": "Верю: {0}",
+                "en": "Believe: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "disbelieveButton",
+            "text": {
+                "ru": "Не верю: {0}",
+                "en": "Doubt: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "matchMark",
+            "text": {
+                "ru": "совпало",
+                "en": "match",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "mismatchMark",
+            "text": {
+                "ru": "не совпало",
+                "en": "no match",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "playerQuestionTitle",
+            "text": {
+                "ru": "Право на вопрос! Спроси её:",
+                "en": "You've earned a question! Ask her:",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "girlQuestionTitle",
+            "text": {
+                "ru": "Она спрашивает:",
+                "en": "She asks:",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "correctAnswerResult",
+            "text": {
+                "ru": "Верно! +{0} HP",
+                "en": "Correct! +{0} HP",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "wrongAnswerResult",
+            "text": {
+                "ru": "Неверно. −{0} HP",
+                "en": "Wrong. −{0} HP",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "playerName",
+            "text": {
+                "ru": "Ты",
+                "en": "You",
+                "isPlaceholder": false
+            }
+        },
+        {
+            "id": "girlName",
+            "text": {
+                "ru": "???",
+                "en": "???",
+                "isPlaceholder": false
+            }
+        },
+        {
+            "id": "healthValue",
+            "text": {
+                "ru": "{0} / {1}",
+                "en": "{0} / {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "damagePopup",
+            "text": {
+                "ru": "−{0}",
+                "en": "−{0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "healPopup",
+            "text": {
+                "ru": "+{0}",
+                "en": "+{0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "toMenuButton",
+            "text": {
+                "ru": "В меню",
+                "en": "Menu",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "trustLabel",
+            "text": {
+                "ru": "Доверие",
+                "en": "Trust",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "trustGainPopup",
+            "text": {
+                "ru": "Доверие +{0}",
+                "en": "Trust +{0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "trustLossPopup",
+            "text": {
+                "ru": "Доверие −{0}",
+                "en": "Trust −{0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "gameTitle",
+            "text": {
+                "ru": "Верю — не верю",
+                "en": "Believe Me Not",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "menuPlay",
+            "text": {
+                "ru": "Играть",
+                "en": "Play",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "menuMemories",
+            "text": {
+                "ru": "Воспоминания",
+                "en": "Memories",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "menuLanguage",
+            "text": {
+                "ru": "Язык",
+                "en": "Language",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "menuSettings",
+            "text": {
+                "ru": "Настройки",
+                "en": "Settings",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "menuExit",
+            "text": {
+                "ru": "Выход",
+                "en": "Quit",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "languageTitle",
+            "text": {
+                "ru": "Язык",
+                "en": "Language",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "languageRussian",
+            "text": {
+                "ru": "Русский",
+                "en": "Русский",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "languageEnglish",
+            "text": {
+                "ru": "English",
+                "en": "English",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "settingsTitle",
+            "text": {
+                "ru": "Настройки",
+                "en": "Settings",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "settingsMusic",
+            "text": {
+                "ru": "Громкость музыки",
+                "en": "Music volume",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "settingsReduceFlashes",
+            "text": {
+                "ru": "Снижение вспышек",
+                "en": "Reduce flashes",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "settingsShake",
+            "text": {
+                "ru": "Сила тряски",
+                "en": "Screen shake",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "memoriesTitle",
+            "text": {
+                "ru": "Воспоминания",
+                "en": "Memories",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "memoriesLocked",
+            "text": {
+                "ru": "???",
+                "en": "???",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "memoriesProgress",
+            "text": {
+                "ru": "Открыто: {0} / {1}",
+                "en": "Remembered: {0} / {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "pauseButton",
+            "text": {
+                "ru": "Пауза",
+                "en": "Pause",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "pauseTitle",
+            "text": {
+                "ru": "Пауза",
+                "en": "Paused",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "pauseContinue",
+            "text": {
+                "ru": "Продолжить",
+                "en": "Continue",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "pauseToMenu",
+            "text": {
+                "ru": "В главное меню",
+                "en": "Main menu",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "confirmToMenu",
+            "text": {
+                "ru": "Выйти в главное меню?\nТекущий матч не сохранится.",
+                "en": "Return to the main menu?\nThe current match won't be saved.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "confirmYes",
+            "text": {
+                "ru": "Да",
+                "en": "Yes",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "confirmNo",
+            "text": {
+                "ru": "Нет",
+                "en": "No",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "mistakesValue",
+            "text": {
+                "ru": "Ошибок: {0}",
+                "en": "Mistakes: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryTitle",
+            "text": {
+                "ru": "Итог раунда",
+                "en": "Round summary",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryGirlCaught",
+            "text": {
+                "ru": "Она поймала тебя на лжи: {0}",
+                "en": "She caught you lying: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryWrongAccusation",
+            "text": {
+                "ru": "Ты зря её обвинил: {0}",
+                "en": "You accused her wrongly: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryNoticedSignal",
+            "text": {
+                "ru": "Она заметила, {0}: {1}",
+                "en": "She noticed {0}: {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryMissedTell",
+            "text": {
+                "ru": "Ты пропустил её признак — {0}: {1}",
+                "en": "You missed her tell, {0}: {1}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryPlayerCaught",
+            "text": {
+                "ru": "Ты поймал её на лжи: {0}",
+                "en": "You caught her lying: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryGirlWrong",
+            "text": {
+                "ru": "Она зря тебе не поверила: {0}",
+                "en": "She doubted you for nothing: {0}",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "summaryQuiet",
+            "text": {
+                "ru": "Никто никого не поймал.",
+                "en": "Nobody caught anybody.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "signalCardCount",
+            "text": {
+                "ru": "сколько карт ты выкладываешь",
+                "en": "how many cards you play",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "signalDecisionTime",
+            "text": {
+                "ru": "как долго ты думаешь",
+                "en": "how long you think",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "signalSelectionChanges",
+            "text": {
+                "ru": "как ты перебираешь карты",
+                "en": "how you shuffle your choice",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "signalRepeatedKind",
+            "text": {
+                "ru": "что ты повторяешь недавний вид",
+                "en": "that you repeat a recent kind",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellLookAway",
+            "text": {
+                "ru": "отводит взгляд",
+                "en": "looks away",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellTouchRibbon",
+            "text": {
+                "ru": "трогает ленту",
+                "en": "touches her ribbon",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellPauseBeforeLine",
+            "text": {
+                "ru": "медлит перед словами",
+                "en": "pauses before speaking",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellRapidBlink",
+            "text": {
+                "ru": "часто моргает",
+                "en": "blinks a lot",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellFastLine",
+            "text": {
+                "ru": "говорит слишком быстро",
+                "en": "talks too fast",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tellSlightSmile",
+            "text": {
+                "ru": "чуть улыбается",
+                "en": "smiles slightly",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialName",
+            "text": {
+                "ru": "Подсказка",
+                "en": "Tip",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialGoal",
+            "text": {
+                "ru": "Береги здоровье: раунд выигрывает тот, у кого его осталось больше. Матч — до {0} побед в раундах.",
+                "en": "Protect your health: whoever has more left wins the round. First to {0} round wins takes the match.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialYourTurn",
+            "text": {
+                "ru": "Твой ход. Перетащи на стол от 1 до {0} карт, нажми «Выложить» и назови зверя. Можно назвать не того — это ложь. Хамелеон подходит под любого зверя.",
+                "en": "Your turn. Drag 1 to {0} cards onto the table, press “Play” and name an animal. You may name the wrong one — that's a lie. The Chameleon counts as any animal.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialVerdict",
+            "text": {
+                "ru": "Она выложила карты и назвала зверя. «Верю» — карты уходят в сброс без проверки. «Не верю» — карты вскрываются: соврала — урон получает она, сказала правду — ты. Чем больше карт, тем больше урон.",
+                "en": "She played cards and named an animal. “Believe” — the cards are discarded unchecked. “Doubt” — the cards are revealed: if she lied, she takes damage; if not, you do. More cards mean more damage.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialPlayerQuestion",
+            "text": {
+                "ru": "Ты поймал её на лжи — за это можно задать ей вопрос.",
+                "en": "You caught her lying — now you may ask her a question.",
+                "isPlaceholder": true
+            }
+        },
+        {
+            "id": "tutorialGirlQuestion",
+            "text": {
+                "ru": "Она поймала тебя — теперь вопрос задаёт она. Выбери ответ.",
+                "en": "She caught you — now she asks. Choose your answer.",
+                "isPlaceholder": true
+            }
+        }
+    ]
+}

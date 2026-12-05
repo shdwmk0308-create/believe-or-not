@@ -1,0 +1,4 @@
+<linker>
+  <assembly fullname="LieGame.Core" preserve="all"/>
+  <assembly fullname="LieGame.Game" preserve="all"/>
+</linker>

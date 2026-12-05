@@ -1,0 +1,79 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/AssetStoreTools*
+/Assets/Plugins/Editor/JetBrains*
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+/Assets/StreamingAssets/aa.meta
+/Assets/StreamingAssets/aa/*
+ExportedObj/
+.consulo/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets and logs
+.env
+.env.*
+*.keystore
+*.jks
+*.pfx
+*.pem
+*.log
+.claude/settings.local.json
+
+# Logs and test results
+Logs$*
+/*.xml
+TestResults*.xml
+
+# Claude Code and work notes
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+/СБОРКА_СЦЕНЫ.md
+/ОБЪЯСНЕНИЕ.md
+/АВТОРСКОЕ.md
+
+# Local backups and tools
+/Резерв/
+/Tools/

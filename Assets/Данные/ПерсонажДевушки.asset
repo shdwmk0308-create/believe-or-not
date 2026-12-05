@@ -1,0 +1,477 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88c044f0c04ef9c498b913ee1ba22968, type: 3}
+  m_Name: "\u041F\u0435\u0440\u0441\u043E\u043D\u0430\u0436\u0414\u0435\u0432\u0443\u0448\u043A\u0438"
+  m_EditorClassIdentifier: LieGame.Game::LieGame.Game.GirlCharacter
+  expressions:
+  - expression: 0
+    eyesOpen: {fileID: 21300000, guid: 4635e7b8a2bafa54c96955b841387c8d, type: 3}
+    eyesClosed: {fileID: 0}
+  - expression: 1
+    eyesOpen: {fileID: 21300000, guid: 4635e7b8a2bafa54c96955b841387c8d, type: 3}
+    eyesClosed: {fileID: 0}
+  - expression: 2
+    eyesOpen: {fileID: 21300000, guid: 4635e7b8a2bafa54c96955b841387c8d, type: 3}
+    eyesClosed: {fileID: 0}
+  - expression: 3
+    eyesOpen: {fileID: 21300000, guid: 4635e7b8a2bafa54c96955b841387c8d, type: 3}
+    eyesClosed: {fileID: 0}
+  - expression: 4
+    eyesOpen: {fileID: 21300000, guid: 4635e7b8a2bafa54c96955b841387c8d, type: 3}
+    eyesClosed: {fileID: 0}
+  faceStages:
+  - fromPlayerWins: 1
+    eyesOpen: {fileID: 21300000, guid: b6fd228d9f43eac45b69728721956fc1, type: 3}
+    eyesClosed: {fileID: 0}
+  sourceJson: {fileID: 4900000, guid: 14eca19750084b946b5511976997e0c2, type: 3}
+  gameStart:
+    expression: 1
+    lines:
+    - ru: "\u041D\u0443 \u0447\u0442\u043E, \u0441\u044B\u0433\u0440\u0430\u0435\u043C?"
+      en: "So\u2026 shall we play?"
+      isPlaceholder: 1
+    - ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0438\u043C, \u0443\u043C\u0435\u0435\u0448\u044C
+        \u043B\u0438 \u0442\u044B \u0432\u0440\u0430\u0442\u044C."
+      en: Let's see if you still know how to lie.
+      isPlaceholder: 1
+    - ru: "\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0443\u0440 \u043D\u0435 \u0436\u0443\u043B\u044C\u043D\u0438\u0447\u0430\u0442\u044C!"
+      en: No cheating, okay? I'll know.
+      isPlaceholder: 1
+  believes:
+    expression: 0
+    lines:
+    - ru: "\u0412\u0435\u0440\u044E."
+      en: I believe you.
+      isPlaceholder: 1
+    - ru: "\u041B\u0430\u0434\u043D\u043E, \u043F\u043E\u0432\u0435\u0440\u044E."
+      en: Fine. I'll believe you.
+      isPlaceholder: 1
+    - ru: "\u0425\u043C\u2026 \u043F\u043E\u0445\u043E\u0436\u0435 \u043D\u0430 \u043F\u0440\u0430\u0432\u0434\u0443."
+      en: "Hm\u2026 that sounds like the truth."
+      isPlaceholder: 1
+    - ru: "\u0412\u0435\u0440\u044E. \u041F\u043E\u043A\u0430 \u0447\u0442\u043E."
+      en: I believe you. For now.
+      isPlaceholder: 1
+    - ru: "\u0417\u0432\u0443\u0447\u0438\u0442 \u0447\u0435\u0441\u0442\u043D\u043E.
+        \u041F\u0440\u0438\u043D\u0438\u043C\u0430\u044E."
+      en: That sounds honest. I'll take it.
+      isPlaceholder: 1
+  disbelieves:
+    expression: 2
+    lines:
+    - ru: "\u041D\u0435 \u0432\u0435\u0440\u044E!"
+      en: I don't believe you!
+      isPlaceholder: 1
+    - ru: "\u0412\u0440\u0451\u0448\u044C \u0432\u0435\u0434\u044C."
+      en: You're lying, aren't you?
+      isPlaceholder: 1
+    - ru: "\u041C\u0435\u043D\u044F \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0434\u0451\u0448\u044C."
+      en: You can't fool me.
+      isPlaceholder: 1
+    - ru: "\u041D\u0443 \u0443\u0436 \u043D\u0435\u0442, \u043D\u0435 \u0432\u0435\u0440\u044E."
+      en: Oh no. Not buying it.
+      isPlaceholder: 1
+    - ru: "\u0421\u043B\u0438\u0448\u043A\u043E\u043C \u0433\u043B\u0430\u0434\u043A\u043E.
+        \u041D\u0435 \u0432\u0435\u0440\u044E."
+      en: Too smooth. I don't believe it.
+      isPlaceholder: 1
+  noticedCardCount:
+    expression: 2
+    lines:
+    - ru: "\u041E\u043F\u044F\u0442\u044C \u0441\u0442\u043E\u043B\u044C\u043A\u043E
+        \u043A\u0430\u0440\u0442? \u041D\u0435 \u0432\u0435\u0440\u044E."
+      en: That many cards again? I don't believe you.
+      isPlaceholder: 1
+    - ru: "\u0422\u044B \u0432\u0441\u0435\u0433\u0434\u0430 \u0441\u0442\u043E\u043B\u044C\u043A\u043E
+        \u0432\u044B\u043A\u043B\u0430\u0434\u044B\u0432\u0430\u0435\u0448\u044C,
+        \u043A\u043E\u0433\u0434\u0430 \u0432\u0440\u0451\u0448\u044C."
+      en: You always play that many when you lie.
+      isPlaceholder: 1
+    - ru: "\u0421\u043B\u0438\u0448\u043A\u043E\u043C \u043C\u043D\u043E\u0433\u043E
+        \u043A\u0430\u0440\u0442 \u0434\u043B\u044F \u043F\u0440\u0430\u0432\u0434\u044B."
+      en: Too many cards to be the truth.
+      isPlaceholder: 1
+  noticedDecisionTime:
+    expression: 2
+    lines:
+    - ru: "\u0422\u044B \u0441\u043B\u0438\u0448\u043A\u043E\u043C \u0434\u043E\u043B\u0433\u043E
+        \u0434\u0443\u043C\u0430\u043B."
+      en: You thought about it too long.
+      isPlaceholder: 1
+    - ru: "\u0414\u043E\u043B\u0433\u043E \u0432\u044B\u0431\u0438\u0440\u0430\u043B.
+        \u041D\u0435 \u0432\u0435\u0440\u044E."
+      en: You took your time. I don't believe you.
+      isPlaceholder: 1
+    - ru: "\u0422\u0430\u043A \u0434\u043E\u043B\u0433\u043E \u043F\u0440\u0430\u0432\u0434\u0443
+        \u043D\u0435 \u0432\u044B\u0431\u0438\u0440\u0430\u044E\u0442."
+      en: Nobody takes that long to tell the truth.
+      isPlaceholder: 1
+  noticedSelectionChanges:
+    expression: 2
+    lines:
+    - ru: "\u0422\u044B \u043F\u0435\u0440\u0435\u0431\u0438\u0440\u0430\u043B \u043A\u0430\u0440\u0442\u044B.
+        \u041D\u0435 \u0432\u0435\u0440\u044E."
+      en: You kept swapping cards. I don't believe you.
+      isPlaceholder: 1
+    - ru: "\u041F\u0435\u0440\u0435\u0434\u0443\u043C\u0430\u043B \u043F\u0430\u0440\u0443
+        \u0440\u0430\u0437? \u041F\u043E\u0434\u043E\u0437\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u043E."
+      en: Changed your mind a few times? Suspicious.
+      isPlaceholder: 1
+    - ru: "\u0421\u043B\u0438\u0448\u043A\u043E\u043C \u0434\u043E\u043B\u0433\u043E
+        \u043F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u044B\u0432\u0430\u043B
+        \u043A\u0430\u0440\u0442\u044B."
+      en: You shuffled those cards around too much.
+      isPlaceholder: 1
+  noticedRepeatedKind:
+    expression: 2
+    lines:
+    - ru: "\u041E\u043F\u044F\u0442\u044C \u044D\u0442\u043E\u0442 \u0432\u0438\u0434?
+        \u041D\u0435 \u0432\u0435\u0440\u044E."
+      en: That kind again? I don't believe you.
+      isPlaceholder: 1
+    - ru: "\u042D\u0442\u043E\u0442 \u0432\u0438\u0434 \u0443\u0436\u0435 \u0431\u044B\u043B.
+        \u041F\u043E\u0434\u043E\u0437\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u043E."
+      en: We just had that kind. Suspicious.
+      isPlaceholder: 1
+    - ru: "\u0422\u044B \u043F\u043E\u0432\u0442\u043E\u0440\u044F\u0435\u0448\u044C\u0441\u044F."
+      en: You're repeating yourself.
+      isPlaceholder: 1
+  caughtLying:
+    expression: 3
+    lines:
+    - ru: "\u041E\u0439\u2026 \u043F\u043E\u043F\u0430\u043B\u0430\u0441\u044C."
+      en: "Oh\u2026 you caught me."
+      isPlaceholder: 1
+    - ru: "\u041E\u0442\u043A\u0443\u0434\u0430 \u0442\u044B \u0437\u043D\u0430\u0435\u0448\u044C?!"
+      en: How did you know?!
+      isPlaceholder: 1
+    - ru: "\u041D\u0443 \u0432\u043E\u0442, \u0440\u0430\u0441\u043A\u0443\u0441\u0438\u043B\u0438."
+      en: Well. Seen right through.
+      isPlaceholder: 1
+  guessedRight:
+    expression: 1
+    lines:
+    - ru: "\u042F \u0442\u0430\u043A \u0438 \u0437\u043D\u0430\u043B\u0430!"
+      en: I knew it!
+      isPlaceholder: 1
+    - ru: "\u0425\u0430, \u0443\u0433\u0430\u0434\u0430\u043B\u0430!"
+      en: Ha! Got you.
+      isPlaceholder: 1
+    - ru: "\u041C\u0435\u043D\u044F \u043D\u0435 \u043E\u0431\u043C\u0430\u043D\u0435\u0448\u044C."
+      en: You can't trick me.
+      isPlaceholder: 1
+  guessedWrong:
+    expression: 3
+    lines:
+    - ru: "\u042D\u0445, \u043F\u0440\u043E\u043C\u0430\u0445\u043D\u0443\u043B\u0430\u0441\u044C."
+      en: "Oh\u2026 I missed."
+      isPlaceholder: 1
+    - ru: "\u041D\u0435 \u043C\u043E\u0436\u0435\u0442 \u0431\u044B\u0442\u044C\u2026"
+      en: "That can't be\u2026"
+      isPlaceholder: 1
+    - ru: "\u0412 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u0440\u0430\u0437
+        \u0443\u0433\u0430\u0434\u0430\u044E."
+      en: I'll get it next time.
+      isPlaceholder: 1
+  tookDamage:
+    expression: 4
+    lines:
+    - ru: "\u0410\u0439\u2026 \u042D\u0442\u043E \u0431\u044B\u043B\u043E \u0431\u043E\u043B\u044C\u043D\u043E."
+      en: "Ow\u2026 That hurt."
+      isPlaceholder: 1
+    - ru: "\u041B\u0430\u0434\u043D\u043E, \u043F\u043E\u0439\u043C\u0430\u043B.
+        \u041D\u0435 \u0440\u0430\u0434\u0443\u0439\u0441\u044F \u0440\u0430\u043D\u044C\u0448\u0435
+        \u0432\u0440\u0435\u043C\u0435\u043D\u0438."
+      en: Fine, you caught me. Don't celebrate yet.
+      isPlaceholder: 1
+    - ru: "\u041D\u0443 \u0432\u043E\u0442\u2026 \u0415\u0449\u0451 \u0438 \u0441\u0435\u0440\u0434\u0446\u0435
+        \u043A\u043E\u043B\u0435\u0442."
+      en: "There\u2026 and now my heart aches too."
+      isPlaceholder: 1
+    - ru: "\u041D\u0435 \u0441\u043C\u043E\u0442\u0440\u0438 \u0442\u0430\u043A.
+        \u042F \u043F\u0440\u043E\u0441\u0442\u043E \u043D\u0435\u0443\u0434\u0430\u0447\u043D\u043E
+        \u0441\u043E\u0432\u0440\u0430\u043B\u0430."
+      en: Don't look at me like that. I just lied badly.
+      isPlaceholder: 1
+  dealtDamage:
+    expression: 2
+    lines:
+    - ru: "\u041F\u043E\u043F\u0430\u043B\u0441\u044F."
+      en: Gotcha.
+      isPlaceholder: 1
+    - ru: "\u042F \u0436\u0435 \u0433\u043E\u0432\u043E\u0440\u0438\u043B\u0430,
+        \u0442\u044B \u043F\u0440\u0438\u043A\u0443\u0441\u044B\u0432\u0430\u0435\u0448\u044C
+        \u0433\u0443\u0431\u0443."
+      en: I told you. You bite your lip.
+      isPlaceholder: 1
+    - ru: "\u0411\u043E\u043B\u044C\u043D\u043E? \u041C\u043D\u0435 \u0442\u043E\u0436\u0435
+        \u0431\u044B\u043B\u043E, \u043A\u043E\u0433\u0434\u0430 \u0442\u044B \u0443\u0435\u0445\u0430\u043B."
+      en: Does it hurt? It hurt me too, when you left.
+      isPlaceholder: 1
+    - ru: "\u0415\u0449\u0451 \u043D\u0435\u043C\u043D\u043E\u0433\u043E \u2014 \u0438
+        \u0440\u0430\u0443\u043D\u0434 \u043C\u043E\u0439."
+      en: A little more, and this round is mine.
+      isPlaceholder: 1
+  roundWon:
+    expression: 1
+    lines:
+    - ru: "\u042D\u0442\u043E\u0442 \u0440\u0430\u0443\u043D\u0434 \u043C\u043E\u0439."
+      en: This round is mine.
+      isPlaceholder: 1
+    - ru: "\u041A\u0430\u043A \u0432 \u0434\u0435\u0442\u0441\u0442\u0432\u0435:
+        \u0442\u044B \u043E\u043F\u044F\u0442\u044C \u043F\u0440\u043E\u0438\u0433\u0440\u0430\u043B."
+      en: 'Just like when we were kids: you lost again.'
+      isPlaceholder: 1
+    - ru: "\u041D\u0435 \u0433\u0440\u0443\u0441\u0442\u0438. \u0415\u0449\u0451
+        \u043E\u0442\u044B\u0433\u0440\u0430\u0435\u0448\u044C\u0441\u044F\u2026
+        \u043C\u043E\u0436\u0435\u0442 \u0431\u044B\u0442\u044C."
+      en: "Don't be sad. You'll win one back\u2026 maybe."
+      isPlaceholder: 1
+  roundLost:
+    expression: 4
+    lines:
+    - ru: "\u041B\u0430\u0434\u043D\u043E, \u044D\u0442\u043E\u0442 \u0440\u0430\u0443\u043D\u0434
+        \u0442\u0432\u043E\u0439."
+      en: All right, this round is yours.
+      isPlaceholder: 1
+    - ru: "\u0425\u043C. \u0422\u044B \u0441\u0442\u0430\u043B \u0432\u043D\u0438\u043C\u0430\u0442\u0435\u043B\u044C\u043D\u0435\u0435."
+      en: Hm. You've become more careful.
+      isPlaceholder: 1
+    - ru: "\u041D\u0435 \u0437\u0430\u0437\u043D\u0430\u0432\u0430\u0439\u0441\u044F,
+        \u044D\u0442\u043E \u0442\u043E\u043B\u044C\u043A\u043E \u043E\u0434\u0438\u043D
+        \u0440\u0430\u0443\u043D\u0434."
+      en: Don't get cocky. It's only one round.
+      isPlaceholder: 1
+  matchWon:
+    expression: 2
+    lines:
+    - ru: "\u042F \u0432\u044B\u0438\u0433\u0440\u0430\u043B\u0430. \u0417\u043D\u0430\u0447\u0438\u0442,
+        \u0432\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u0442\u044C \u043F\u043E\u043A\u0430
+        \u043D\u0435\u0447\u0435\u0433\u043E."
+      en: I won. So there's nothing to remember yet.
+      isPlaceholder: 1
+    - ru: "\u0421\u043D\u043E\u0432\u0430 \u043F\u0440\u043E\u0438\u0433\u0440\u0430\u043B.
+        \u041A\u0430\u043A \u0442\u043E\u0433\u0434\u0430, \u043D\u0430 \u0432\u0435\u0440\u0430\u043D\u0434\u0435."
+      en: You lost again. Just like back then, on the porch.
+      isPlaceholder: 1
+    - ru: "\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u0431\u0435\u0437 \u0438\u0441\u0442\u043E\u0440\u0438\u0439.
+        \u041F\u0440\u0438\u0445\u043E\u0434\u0438 \u0435\u0449\u0451."
+      en: No stories today. Come back again.
+      isPlaceholder: 1
+  matchLost:
+    expression: 3
+    lines:
+    - ru: "\u0422\u044B \u0432\u044B\u0438\u0433\u0440\u0430\u043B\u2026 \u041D\u0443
+        \u0447\u0442\u043E \u0436, \u0443\u0433\u043E\u0432\u043E\u0440 \u0435\u0441\u0442\u044C
+        \u0443\u0433\u043E\u0432\u043E\u0440."
+      en: "You won\u2026 Well, a deal is a deal."
+      isPlaceholder: 1
+    - ru: "\u041B\u0430\u0434\u043D\u043E, \u0442\u0432\u043E\u044F \u0432\u0437\u044F\u043B\u0430.
+        \u0421\u043B\u0443\u0448\u0430\u0439 \u0432\u043D\u0438\u043C\u0430\u0442\u0435\u043B\u044C\u043D\u043E."
+      en: Fine, you win. Listen closely.
+      isPlaceholder: 1
+    - ru: "\u041F\u043E\u0431\u0435\u0434\u0438\u043B. \u0417\u043D\u0430\u0447\u0438\u0442,
+        \u0437\u0430\u0441\u043B\u0443\u0436\u0438\u043B \u043D\u0435\u043C\u043D\u043E\u0433\u043E
+        \u043F\u0440\u0430\u0432\u0434\u044B."
+      en: You won. So you've earned a little truth.
+      isPlaceholder: 1
+  roundTwoStart:
+    expression: 2
+    lines:
+    - ru: "\u042F \u043D\u0430\u0447\u0438\u043D\u0430\u044E \u0442\u0435\u0431\u044F
+        \u043F\u043E\u043D\u0438\u043C\u0430\u0442\u044C\u2026"
+      en: "I'm starting to understand you\u2026"
+      isPlaceholder: 1
+    - ru: "\u0412\u0442\u043E\u0440\u043E\u0439 \u0440\u0430\u0443\u043D\u0434. \u0422\u0435\u043F\u0435\u0440\u044C
+        \u044F \u0437\u043D\u0430\u044E, \u043A\u0443\u0434\u0430 \u0442\u044B \u0441\u043C\u043E\u0442\u0440\u0438\u0448\u044C,
+        \u043A\u043E\u0433\u0434\u0430 \u0432\u0440\u0451\u0448\u044C."
+      en: Round two. Now I know where you look when you lie.
+      isPlaceholder: 1
+    - ru: "\u0422\u044B \u0432\u0441\u0451 \u0442\u0430\u043A \u0436\u0435 \u043F\u0440\u0438\u043A\u0443\u0441\u044B\u0432\u0430\u0435\u0448\u044C
+        \u0433\u0443\u0431\u0443. \u042F \u0437\u0430\u043C\u0435\u0442\u0438\u043B\u0430."
+      en: You still bite your lip. I noticed.
+      isPlaceholder: 1
+    - ru: "\u0420\u0430\u0437\u043E\u0433\u0440\u0435\u043B\u0438\u0441\u044C. \u0414\u0430\u043B\u044C\u0448\u0435
+        \u0431\u0443\u0434\u0435\u0442 \u0442\u0440\u0443\u0434\u043D\u0435\u0435."
+      en: We've warmed up. It gets harder from here.
+      isPlaceholder: 1
+  roundThreeStart:
+    expression: 2
+    lines:
+    - ru: "\u0422\u0440\u0435\u0442\u0438\u0439 \u0440\u0430\u0443\u043D\u0434. \u042F
+        \u0432\u0438\u0436\u0443 \u0442\u0435\u0431\u044F \u043D\u0430\u0441\u043A\u0432\u043E\u0437\u044C."
+      en: Round three. I can see right through you.
+      isPlaceholder: 1
+    - ru: "\u0422\u0435\u043F\u0435\u0440\u044C \u043D\u0435 \u0441\u043F\u0440\u044F\u0447\u0435\u0448\u044C\u0441\u044F.
+        \u042F \u043F\u043E\u043C\u043D\u044E \u043A\u0430\u0436\u0434\u0443\u044E
+        \u0442\u0432\u043E\u044E \u043F\u0440\u0438\u0432\u044B\u0447\u043A\u0443."
+      en: You can't hide now. I remember every one of your habits.
+      isPlaceholder: 1
+    - ru: "\u0422\u044B \u0442\u0430\u043A\u043E\u0439 \u0436\u0435, \u043A\u0430\u043A
+        \u0442\u043E\u0433\u0434\u0430. \u042D\u0442\u043E \u0442\u0435\u0431\u044F
+        \u0438 \u0432\u044B\u0434\u0430\u0451\u0442."
+      en: You're the same as you were back then. That's what gives you away.
+      isPlaceholder: 1
+    - ru: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0440\u0430\u0443\u043D\u0434.
+        \u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0438 \u043C\u043D\u0435 \u0432
+        \u0433\u043B\u0430\u0437\u0430 \u0438 \u0441\u043E\u0432\u0440\u0438, \u0435\u0441\u043B\u0438
+        \u0441\u043C\u043E\u0436\u0435\u0448\u044C."
+      en: Last round. Look me in the eye and lie, if you can.
+      isPlaceholder: 1
+  claimThreeCards:
+    expression: 3
+    lines:
+    - ru: "\u0426\u0435\u043B\u044B\u0445 \u0442\u0440\u0438? \u0421\u043C\u0435\u043B\u043E."
+      en: Three of them? Bold.
+      isPlaceholder: 1
+    - ru: "\u0422\u0440\u0438 \u0441\u0440\u0430\u0437\u0443? \u041D\u0443-\u043D\u0443\u2026"
+      en: "Three at once? Well, well\u2026"
+      isPlaceholder: 1
+    - ru: "\u0422\u0440\u0438 \u043E\u0434\u0438\u043D\u0430\u043A\u043E\u0432\u044B\u0445?
+        \u041A\u0430\u043A \u0443\u0434\u043E\u0431\u043D\u043E."
+      en: Three of a kind? How convenient.
+      isPlaceholder: 1
+    - ru: "\u0422\u0440\u0438 \u043A\u0430\u0440\u0442\u044B\u2026 \u0422\u044B \u0442\u043E\u0447\u043D\u043E
+        \u0443\u0432\u0435\u0440\u0435\u043D?"
+      en: "Three cards\u2026 Are you sure?"
+      isPlaceholder: 1
+  claimFourCards:
+    expression: 3
+    lines:
+    - ru: "\u0427\u0435\u0442\u044B\u0440\u0435?! \u0421\u0435\u0440\u044C\u0451\u0437\u043D\u043E?"
+      en: Four?! Seriously?
+      isPlaceholder: 1
+    - ru: "\u0412\u0441\u0435 \u0447\u0435\u0442\u044B\u0440\u0435 \u0440\u0430\u0437\u043E\u043C?
+        \u041D\u0435 \u0432\u0435\u0440\u0438\u0442\u0441\u044F\u2026"
+      en: "All four at once? Hard to believe\u2026"
+      isPlaceholder: 1
+    - ru: "\u0426\u0435\u043B\u044B\u0445 \u0447\u0435\u0442\u044B\u0440\u0435? \u042D\u0442\u043E
+        \u0443\u0436\u0435 \u043D\u0430\u0433\u043B\u043E\u0441\u0442\u044C."
+      en: Four whole cards? Now that's just cheeky.
+      isPlaceholder: 1
+    - ru: "\u0427\u0435\u0442\u044B\u0440\u0435 \u043E\u0434\u0438\u043D\u0430\u043A\u043E\u0432\u044B\u0445\u2026
+        \u041A\u0430\u043A\u0430\u044F \u0443\u0434\u0430\u0447\u0430, \u043F\u0440\u0430\u0432\u0434\u0430?"
+      en: "Four of a kind\u2026 What luck, right?"
+      isPlaceholder: 1
+  girlClaim:
+    expression: 0
+    lines:
+    - ru: "\u042D\u0442\u043E {0}."
+      en: It's {0}.
+      isPlaceholder: 1
+    - ru: "\u041A\u043B\u0430\u0434\u0443 {0}."
+      en: Laying down {0}.
+      isPlaceholder: 1
+    - ru: "{0}. \u0412\u0435\u0440\u0438\u0448\u044C?"
+      en: '{0}. Believe me?'
+      isPlaceholder: 1
+  correctAnswer:
+    expression: 1
+    lines:
+    - ru: "\u041F\u043E\u043C\u043D\u0438\u0448\u044C\u2026 \u042D\u0442\u043E \u043F\u0440\u0438\u044F\u0442\u043D\u043E."
+      en: "You remember\u2026 That's nice."
+      isPlaceholder: 1
+    - ru: "\u041D\u0430\u0434\u043E \u0436\u0435, \u043D\u0435 \u0432\u0441\u0451
+        \u0437\u0430\u0431\u044B\u043B."
+      en: Well. You haven't forgotten everything.
+      isPlaceholder: 1
+    - ru: "\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E. \u042F \u0440\u0430\u0434\u0430."
+      en: That's right. I'm glad.
+      isPlaceholder: 1
+  wrongAnswer:
+    expression: 4
+    lines:
+    - ru: "\u041D\u0435\u0442. \u0421\u043E\u0432\u0441\u0435\u043C \u043D\u0435
+        \u0442\u0430\u043A."
+      en: No. Not like that at all.
+      isPlaceholder: 1
+    - ru: "\u042D\u0445 \u0442\u044B\u2026 \u041D\u0435\u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E."
+      en: "Oh, you\u2026 That's wrong."
+      isPlaceholder: 1
+    - ru: "\u041D\u0435 \u0443\u0433\u0430\u0434\u0430\u043B. \u041E\u0431\u0438\u0434\u043D\u043E."
+      en: Wrong guess. That stings.
+      isPlaceholder: 1
+  trustUp:
+    expression: 1
+    lines:
+    - ru: "\u0417\u043D\u0430\u0435\u0448\u044C\u2026 \u043A\u0430\u0436\u0435\u0442\u0441\u044F,
+        \u044F \u0441\u043D\u043E\u0432\u0430 \u043C\u043E\u0433\u0443 \u0442\u0435\u0431\u0435
+        \u0434\u043E\u0432\u0435\u0440\u044F\u0442\u044C."
+      en: "You know\u2026 I think I can trust you again."
+      isPlaceholder: 1
+    - ru: "\u0421 \u0442\u043E\u0431\u043E\u0439 \u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0441\u044F
+        \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u0435\u0435."
+      en: It's getting easier around you.
+      isPlaceholder: 1
+    - ru: "\u0412\u043E\u0442 \u0442\u0430\u043A\u0438\u043C \u044F \u0442\u0435\u0431\u044F
+        \u0438 \u043F\u043E\u043C\u043D\u044E."
+      en: That's the you I remember.
+      isPlaceholder: 1
+    - ru: "\u041B\u0430\u0434\u043D\u043E. \u0415\u0449\u0451 \u043D\u0435\u043C\u043D\u043E\u0433\u043E
+        \u2014 \u0438 \u044F \u043F\u043E\u0432\u0435\u0440\u044E \u0442\u0435\u0431\u0435
+        \u043F\u043E-\u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0435\u043C\u0443."
+      en: All right. A little more, and I'll really believe you.
+      isPlaceholder: 1
+  trustDown:
+    expression: 4
+    lines:
+    - ru: "\u042F \u0434\u0443\u043C\u0430\u043B\u0430, \u0442\u044B \u0441\u0442\u0430\u043B
+        \u0447\u0435\u0441\u0442\u043D\u0435\u0435."
+      en: I thought you'd become more honest.
+      isPlaceholder: 1
+    - ru: "\u041E\u043F\u044F\u0442\u044C. \u041C\u043D\u0435 \u043E\u0442 \u044D\u0442\u043E\u0433\u043E
+        \u0433\u0440\u0443\u0441\u0442\u043D\u043E."
+      en: Again. It makes me sad.
+      isPlaceholder: 1
+    - ru: "\u0422\u0435\u043F\u0435\u0440\u044C \u043A\u0430\u0436\u0434\u043E\u0435
+        \u0442\u0432\u043E\u0451 \u0441\u043B\u043E\u0432\u043E \u043F\u0440\u0438\u0434\u0451\u0442\u0441\u044F
+        \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0442\u044C."
+      en: Now I'll have to check every word you say.
+      isPlaceholder: 1
+    - ru: "\u0422\u044B \u0432\u0441\u0451 \u0431\u043E\u043B\u044C\u0448\u0435 \u043F\u043E\u0445\u043E\u0436
+        \u043D\u0430 \u0442\u043E\u0433\u043E, \u043A\u0442\u043E \u0443\u0435\u0445\u0430\u043B
+        \u043D\u0435 \u043F\u043E\u043F\u0440\u043E\u0449\u0430\u0432\u0448\u0438\u0441\u044C."
+      en: You look more and more like the one who left without saying goodbye.
+      isPlaceholder: 1
+  believeChance: 0.5
+  emptyKindBelieveChance: 0.1
+  kindCountMaxShift: 0.2
+  profileWindow: 6
+  profileMaxShift: 0.15
+  cautionShift: 0.15
+  confidenceShift: 0.1
+  moodDuration: 2
+  impossibleBelieveChance: 0.05
+  signalMaxShift: 0.3
+  notableSignalShift: 0.12
+  startTrust: 50
+  caughtLyingTrust: -8
+  wrongDisbeliefTrust: 6
+  trustDriftPerTurn: 2
+  maxTrustShift: 0.25
+  notableTrustChange: 12
+  cardCountWeights:
+  - 0.4
+  - 0.3
+  - 0.2
+  - 0.1
+  cardWeights:
+  - kind: 0
+    weight: 1
+  - kind: 1
+    weight: 1
+  - kind: 2
+    weight: 1
+  - kind: 3
+    weight: 1
+  - kind: 4
+    weight: 1

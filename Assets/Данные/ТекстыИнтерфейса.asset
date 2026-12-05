@@ -1,0 +1,494 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991d411fa8667334180610afab4c8517, type: 3}
+  m_Name: "\u0422\u0435\u043A\u0441\u0442\u044B\u0418\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430"
+  m_EditorClassIdentifier: LieGame.Game::LieGame.Game.UiTexts
+  sourceJson: {fileID: 4900000, guid: aefac621445bc35479888982a8ead64f, type: 3}
+  items:
+  - id: playerTurn
+    text:
+      ru: "\u0422\u0432\u043E\u0439 \u0445\u043E\u0434"
+      en: Your turn
+      isPlaceholder: 1
+  - id: girlTurn
+    text:
+      ru: "\u0415\u0451 \u0445\u043E\u0434"
+      en: Her turn
+      isPlaceholder: 1
+  - id: roundStart
+    text:
+      ru: "\u0420\u0430\u0443\u043D\u0434 {0}"
+      en: Round {0}
+      isPlaceholder: 1
+  - id: roundIndicator
+    text:
+      ru: "\u0420\u0430\u0443\u043D\u0434 {0} / {1}"
+      en: Round {0} / {1}
+      isPlaceholder: 1
+  - id: playerRoundWin
+    text:
+      ru: "\u0420\u0430\u0443\u043D\u0434 \u0437\u0430 \u0442\u043E\u0431\u043E\u0439"
+      en: The round is yours
+      isPlaceholder: 1
+  - id: girlRoundWin
+    text:
+      ru: "\u0420\u0430\u0443\u043D\u0434 \u0437\u0430 \u043D\u0435\u0439"
+      en: The round is hers
+      isPlaceholder: 1
+  - id: roundDraw
+    text:
+      ru: "\u041D\u0438\u0447\u044C\u044F \u2014 \u0440\u0430\u0443\u043D\u0434 \u043F\u0435\u0440\u0435\u0438\u0433\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F"
+      en: "A draw \u2014 the round starts over"
+      isPlaceholder: 1
+  - id: defeatTitle
+    text:
+      ru: "\u041F\u043E\u0440\u0430\u0436\u0435\u043D\u0438\u0435\n\u041E\u043D\u0430
+        \u0432\u044B\u0438\u0433\u0440\u0430\u043B\u0430 \u043C\u0430\u0442\u0447
+        {0} : {1}"
+      en: 'Defeat
+
+        She won the match {0} : {1}'
+      isPlaceholder: 1
+  - id: restartButton
+    text:
+      ru: "\u0417\u0430\u043D\u043E\u0432\u043E"
+      en: Play again
+      isPlaceholder: 1
+  - id: nextButton
+    text:
+      ru: "\u0414\u0430\u043B\u044C\u0448\u0435"
+      en: Next
+      isPlaceholder: 1
+  - id: dragHint
+    text:
+      ru: "\u041F\u0435\u0440\u0435\u0442\u0430\u0449\u0438 \u043A\u0430\u0440\u0442\u044B
+        \u043D\u0430 \u0441\u0442\u043E\u043B"
+      en: Drag cards onto the table
+      isPlaceholder: 1
+  - id: selectionCounter
+    text:
+      ru: "\u041D\u0430 \u0441\u0442\u043E\u043B\u0435: {0} / {1}"
+      en: 'On the table: {0} / {1}'
+      isPlaceholder: 1
+  - id: playButton
+    text:
+      ru: "\u0412\u044B\u043B\u043E\u0436\u0438\u0442\u044C"
+      en: Play
+      isPlaceholder: 1
+  - id: cancelSelectionButton
+    text:
+      ru: "\u0417\u0430\u0431\u0440\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u044B"
+      en: Take back
+      isPlaceholder: 1
+  - id: discardSetButton
+    text:
+      ru: "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C 4 \xD7 {0}"
+      en: "Discard 4 \xD7 {0}"
+      isPlaceholder: 1
+  - id: discardSetCaption
+    text:
+      ru: "\u0421\u0431\u0440\u043E\u0441: {0}"
+      en: 'Discarded: {0}'
+      isPlaceholder: 1
+  - id: claimTitle
+    text:
+      ru: "\u041D\u0430\u0437\u043E\u0432\u0438 \u043A\u0430\u0440\u0442\u0443:"
+      en: 'Name the card:'
+      isPlaceholder: 1
+  - id: backButton
+    text:
+      ru: "\u041D\u0430\u0437\u0430\u0434"
+      en: Back
+      isPlaceholder: 1
+  - id: claimFormat
+    text:
+      ru: "{0} \xD7 {1}"
+      en: "{0} \xD7 {1}"
+      isPlaceholder: 1
+  - id: verdictTitle
+    text:
+      ru: "\u0412\u0435\u0440\u0438\u0448\u044C?"
+      en: Do you believe her?
+      isPlaceholder: 1
+  - id: believeButton
+    text:
+      ru: "\u0412\u0435\u0440\u044E: {0}"
+      en: 'Believe: {0}'
+      isPlaceholder: 1
+  - id: disbelieveButton
+    text:
+      ru: "\u041D\u0435 \u0432\u0435\u0440\u044E: {0}"
+      en: 'Doubt: {0}'
+      isPlaceholder: 1
+  - id: matchMark
+    text:
+      ru: "\u0441\u043E\u0432\u043F\u0430\u043B\u043E"
+      en: match
+      isPlaceholder: 1
+  - id: mismatchMark
+    text:
+      ru: "\u043D\u0435 \u0441\u043E\u0432\u043F\u0430\u043B\u043E"
+      en: no match
+      isPlaceholder: 1
+  - id: playerQuestionTitle
+    text:
+      ru: "\u041F\u0440\u0430\u0432\u043E \u043D\u0430 \u0432\u043E\u043F\u0440\u043E\u0441!
+        \u0421\u043F\u0440\u043E\u0441\u0438 \u0435\u0451:"
+      en: 'You''ve earned a question! Ask her:'
+      isPlaceholder: 1
+  - id: girlQuestionTitle
+    text:
+      ru: "\u041E\u043D\u0430 \u0441\u043F\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442:"
+      en: 'She asks:'
+      isPlaceholder: 1
+  - id: correctAnswerResult
+    text:
+      ru: "\u0412\u0435\u0440\u043D\u043E! +{0} HP"
+      en: Correct! +{0} HP
+      isPlaceholder: 1
+  - id: wrongAnswerResult
+    text:
+      ru: "\u041D\u0435\u0432\u0435\u0440\u043D\u043E. \u2212{0} HP"
+      en: "Wrong. \u2212{0} HP"
+      isPlaceholder: 1
+  - id: playerName
+    text:
+      ru: "\u0422\u044B"
+      en: You
+      isPlaceholder: 0
+  - id: girlName
+    text:
+      ru: ???
+      en: ???
+      isPlaceholder: 0
+  - id: healthValue
+    text:
+      ru: '{0} / {1}'
+      en: '{0} / {1}'
+      isPlaceholder: 1
+  - id: damagePopup
+    text:
+      ru: "\u2212{0}"
+      en: "\u2212{0}"
+      isPlaceholder: 1
+  - id: healPopup
+    text:
+      ru: +{0}
+      en: +{0}
+      isPlaceholder: 1
+  - id: toMenuButton
+    text:
+      ru: "\u0412 \u043C\u0435\u043D\u044E"
+      en: Menu
+      isPlaceholder: 1
+  - id: trustLabel
+    text:
+      ru: "\u0414\u043E\u0432\u0435\u0440\u0438\u0435"
+      en: Trust
+      isPlaceholder: 1
+  - id: trustGainPopup
+    text:
+      ru: "\u0414\u043E\u0432\u0435\u0440\u0438\u0435 +{0}"
+      en: Trust +{0}
+      isPlaceholder: 1
+  - id: trustLossPopup
+    text:
+      ru: "\u0414\u043E\u0432\u0435\u0440\u0438\u0435 \u2212{0}"
+      en: "Trust \u2212{0}"
+      isPlaceholder: 1
+  - id: gameTitle
+    text:
+      ru: "\u0412\u0435\u0440\u044E \u2014 \u043D\u0435 \u0432\u0435\u0440\u044E"
+      en: Believe Me Not
+      isPlaceholder: 1
+  - id: menuPlay
+    text:
+      ru: "\u0418\u0433\u0440\u0430\u0442\u044C"
+      en: Play
+      isPlaceholder: 1
+  - id: menuMemories
+    text:
+      ru: "\u0412\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F"
+      en: Memories
+      isPlaceholder: 1
+  - id: menuLanguage
+    text:
+      ru: "\u042F\u0437\u044B\u043A"
+      en: Language
+      isPlaceholder: 1
+  - id: menuSettings
+    text:
+      ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+      en: Settings
+      isPlaceholder: 1
+  - id: menuExit
+    text:
+      ru: "\u0412\u044B\u0445\u043E\u0434"
+      en: Quit
+      isPlaceholder: 1
+  - id: languageTitle
+    text:
+      ru: "\u042F\u0437\u044B\u043A"
+      en: Language
+      isPlaceholder: 1
+  - id: languageRussian
+    text:
+      ru: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      en: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      isPlaceholder: 1
+  - id: languageEnglish
+    text:
+      ru: English
+      en: English
+      isPlaceholder: 1
+  - id: settingsTitle
+    text:
+      ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+      en: Settings
+      isPlaceholder: 1
+  - id: settingsMusic
+    text:
+      ru: "\u0413\u0440\u043E\u043C\u043A\u043E\u0441\u0442\u044C \u043C\u0443\u0437\u044B\u043A\u0438"
+      en: Music volume
+      isPlaceholder: 1
+  - id: settingsReduceFlashes
+    text:
+      ru: "\u0421\u043D\u0438\u0436\u0435\u043D\u0438\u0435 \u0432\u0441\u043F\u044B\u0448\u0435\u043A"
+      en: Reduce flashes
+      isPlaceholder: 1
+  - id: settingsShake
+    text:
+      ru: "\u0421\u0438\u043B\u0430 \u0442\u0440\u044F\u0441\u043A\u0438"
+      en: Screen shake
+      isPlaceholder: 1
+  - id: memoriesTitle
+    text:
+      ru: "\u0412\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F"
+      en: Memories
+      isPlaceholder: 1
+  - id: memoriesLocked
+    text:
+      ru: ???
+      en: ???
+      isPlaceholder: 1
+  - id: memoriesProgress
+    text:
+      ru: "\u041E\u0442\u043A\u0440\u044B\u0442\u043E: {0} / {1}"
+      en: 'Remembered: {0} / {1}'
+      isPlaceholder: 1
+  - id: pauseButton
+    text:
+      ru: "\u041F\u0430\u0443\u0437\u0430"
+      en: Pause
+      isPlaceholder: 1
+  - id: pauseTitle
+    text:
+      ru: "\u041F\u0430\u0443\u0437\u0430"
+      en: Paused
+      isPlaceholder: 1
+  - id: pauseContinue
+    text:
+      ru: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      en: Continue
+      isPlaceholder: 1
+  - id: pauseToMenu
+    text:
+      ru: "\u0412 \u0433\u043B\u0430\u0432\u043D\u043E\u0435 \u043C\u0435\u043D\u044E"
+      en: Main menu
+      isPlaceholder: 1
+  - id: confirmToMenu
+    text:
+      ru: "\u0412\u044B\u0439\u0442\u0438 \u0432 \u0433\u043B\u0430\u0432\u043D\u043E\u0435
+        \u043C\u0435\u043D\u044E?\n\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u043C\u0430\u0442\u0447
+        \u043D\u0435 \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u0441\u044F."
+      en: 'Return to the main menu?
+
+        The current match won''t be saved.'
+      isPlaceholder: 1
+  - id: confirmYes
+    text:
+      ru: "\u0414\u0430"
+      en: Yes
+      isPlaceholder: 1
+  - id: confirmNo
+    text:
+      ru: "\u041D\u0435\u0442"
+      en: No
+      isPlaceholder: 1
+  - id: mistakesValue
+    text:
+      ru: "\u041E\u0448\u0438\u0431\u043E\u043A: {0}"
+      en: 'Mistakes: {0}'
+      isPlaceholder: 1
+  - id: summaryTitle
+    text:
+      ru: "\u0418\u0442\u043E\u0433 \u0440\u0430\u0443\u043D\u0434\u0430"
+      en: Round summary
+      isPlaceholder: 1
+  - id: summaryGirlCaught
+    text:
+      ru: "\u041E\u043D\u0430 \u043F\u043E\u0439\u043C\u0430\u043B\u0430 \u0442\u0435\u0431\u044F
+        \u043D\u0430 \u043B\u0436\u0438: {0}"
+      en: 'She caught you lying: {0}'
+      isPlaceholder: 1
+  - id: summaryWrongAccusation
+    text:
+      ru: "\u0422\u044B \u0437\u0440\u044F \u0435\u0451 \u043E\u0431\u0432\u0438\u043D\u0438\u043B:
+        {0}"
+      en: 'You accused her wrongly: {0}'
+      isPlaceholder: 1
+  - id: summaryNoticedSignal
+    text:
+      ru: "\u041E\u043D\u0430 \u0437\u0430\u043C\u0435\u0442\u0438\u043B\u0430, {0}:
+        {1}"
+      en: 'She noticed {0}: {1}'
+      isPlaceholder: 1
+  - id: summaryMissedTell
+    text:
+      ru: "\u0422\u044B \u043F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u043B \u0435\u0451
+        \u043F\u0440\u0438\u0437\u043D\u0430\u043A \u2014 {0}: {1}"
+      en: 'You missed her tell, {0}: {1}'
+      isPlaceholder: 1
+  - id: summaryPlayerCaught
+    text:
+      ru: "\u0422\u044B \u043F\u043E\u0439\u043C\u0430\u043B \u0435\u0451 \u043D\u0430
+        \u043B\u0436\u0438: {0}"
+      en: 'You caught her lying: {0}'
+      isPlaceholder: 1
+  - id: summaryGirlWrong
+    text:
+      ru: "\u041E\u043D\u0430 \u0437\u0440\u044F \u0442\u0435\u0431\u0435 \u043D\u0435
+        \u043F\u043E\u0432\u0435\u0440\u0438\u043B\u0430: {0}"
+      en: 'She doubted you for nothing: {0}'
+      isPlaceholder: 1
+  - id: summaryQuiet
+    text:
+      ru: "\u041D\u0438\u043A\u0442\u043E \u043D\u0438\u043A\u043E\u0433\u043E \u043D\u0435
+        \u043F\u043E\u0439\u043C\u0430\u043B."
+      en: Nobody caught anybody.
+      isPlaceholder: 1
+  - id: signalCardCount
+    text:
+      ru: "\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u043A\u0430\u0440\u0442 \u0442\u044B
+        \u0432\u044B\u043A\u043B\u0430\u0434\u044B\u0432\u0430\u0435\u0448\u044C"
+      en: how many cards you play
+      isPlaceholder: 1
+  - id: signalDecisionTime
+    text:
+      ru: "\u043A\u0430\u043A \u0434\u043E\u043B\u0433\u043E \u0442\u044B \u0434\u0443\u043C\u0430\u0435\u0448\u044C"
+      en: how long you think
+      isPlaceholder: 1
+  - id: signalSelectionChanges
+    text:
+      ru: "\u043A\u0430\u043A \u0442\u044B \u043F\u0435\u0440\u0435\u0431\u0438\u0440\u0430\u0435\u0448\u044C
+        \u043A\u0430\u0440\u0442\u044B"
+      en: how you shuffle your choice
+      isPlaceholder: 1
+  - id: signalRepeatedKind
+    text:
+      ru: "\u0447\u0442\u043E \u0442\u044B \u043F\u043E\u0432\u0442\u043E\u0440\u044F\u0435\u0448\u044C
+        \u043D\u0435\u0434\u0430\u0432\u043D\u0438\u0439 \u0432\u0438\u0434"
+      en: that you repeat a recent kind
+      isPlaceholder: 1
+  - id: tellLookAway
+    text:
+      ru: "\u043E\u0442\u0432\u043E\u0434\u0438\u0442 \u0432\u0437\u0433\u043B\u044F\u0434"
+      en: looks away
+      isPlaceholder: 1
+  - id: tellTouchRibbon
+    text:
+      ru: "\u0442\u0440\u043E\u0433\u0430\u0435\u0442 \u043B\u0435\u043D\u0442\u0443"
+      en: touches her ribbon
+      isPlaceholder: 1
+  - id: tellPauseBeforeLine
+    text:
+      ru: "\u043C\u0435\u0434\u043B\u0438\u0442 \u043F\u0435\u0440\u0435\u0434 \u0441\u043B\u043E\u0432\u0430\u043C\u0438"
+      en: pauses before speaking
+      isPlaceholder: 1
+  - id: tellRapidBlink
+    text:
+      ru: "\u0447\u0430\u0441\u0442\u043E \u043C\u043E\u0440\u0433\u0430\u0435\u0442"
+      en: blinks a lot
+      isPlaceholder: 1
+  - id: tellFastLine
+    text:
+      ru: "\u0433\u043E\u0432\u043E\u0440\u0438\u0442 \u0441\u043B\u0438\u0448\u043A\u043E\u043C
+        \u0431\u044B\u0441\u0442\u0440\u043E"
+      en: talks too fast
+      isPlaceholder: 1
+  - id: tellSlightSmile
+    text:
+      ru: "\u0447\u0443\u0442\u044C \u0443\u043B\u044B\u0431\u0430\u0435\u0442\u0441\u044F"
+      en: smiles slightly
+      isPlaceholder: 1
+  - id: tutorialName
+    text:
+      ru: "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430"
+      en: Tip
+      isPlaceholder: 1
+  - id: tutorialGoal
+    text:
+      ru: "\u0411\u0435\u0440\u0435\u0433\u0438 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u0435:
+        \u0440\u0430\u0443\u043D\u0434 \u0432\u044B\u0438\u0433\u0440\u044B\u0432\u0430\u0435\u0442
+        \u0442\u043E\u0442, \u0443 \u043A\u043E\u0433\u043E \u0435\u0433\u043E \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C
+        \u0431\u043E\u043B\u044C\u0448\u0435. \u041C\u0430\u0442\u0447 \u2014 \u0434\u043E
+        {0} \u043F\u043E\u0431\u0435\u0434 \u0432 \u0440\u0430\u0443\u043D\u0434\u0430\u0445."
+      en: 'Protect your health: whoever has more left wins the round. First to {0}
+        round wins takes the match.'
+      isPlaceholder: 1
+  - id: tutorialYourTurn
+    text:
+      ru: "\u0422\u0432\u043E\u0439 \u0445\u043E\u0434. \u041F\u0435\u0440\u0435\u0442\u0430\u0449\u0438
+        \u043D\u0430 \u0441\u0442\u043E\u043B \u043E\u0442 1 \u0434\u043E {0} \u043A\u0430\u0440\u0442,
+        \u043D\u0430\u0436\u043C\u0438 \xAB\u0412\u044B\u043B\u043E\u0436\u0438\u0442\u044C\xBB
+        \u0438 \u043D\u0430\u0437\u043E\u0432\u0438 \u0437\u0432\u0435\u0440\u044F.
+        \u041C\u043E\u0436\u043D\u043E \u043D\u0430\u0437\u0432\u0430\u0442\u044C
+        \u043D\u0435 \u0442\u043E\u0433\u043E \u2014 \u044D\u0442\u043E \u043B\u043E\u0436\u044C.
+        \u0425\u0430\u043C\u0435\u043B\u0435\u043E\u043D \u043F\u043E\u0434\u0445\u043E\u0434\u0438\u0442
+        \u043F\u043E\u0434 \u043B\u044E\u0431\u043E\u0433\u043E \u0437\u0432\u0435\u0440\u044F."
+      en: "Your turn. Drag 1 to {0} cards onto the table, press \u201CPlay\u201D
+        and name an animal. You may name the wrong one \u2014 that's a lie. The Chameleon
+        counts as any animal."
+      isPlaceholder: 1
+  - id: tutorialVerdict
+    text:
+      ru: "\u041E\u043D\u0430 \u0432\u044B\u043B\u043E\u0436\u0438\u043B\u0430 \u043A\u0430\u0440\u0442\u044B
+        \u0438 \u043D\u0430\u0437\u0432\u0430\u043B\u0430 \u0437\u0432\u0435\u0440\u044F.
+        \xAB\u0412\u0435\u0440\u044E\xBB \u2014 \u043A\u0430\u0440\u0442\u044B \u0443\u0445\u043E\u0434\u044F\u0442
+        \u0432 \u0441\u0431\u0440\u043E\u0441 \u0431\u0435\u0437 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0438.
+        \xAB\u041D\u0435 \u0432\u0435\u0440\u044E\xBB \u2014 \u043A\u0430\u0440\u0442\u044B
+        \u0432\u0441\u043A\u0440\u044B\u0432\u0430\u044E\u0442\u0441\u044F: \u0441\u043E\u0432\u0440\u0430\u043B\u0430
+        \u2014 \u0443\u0440\u043E\u043D \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442
+        \u043E\u043D\u0430, \u0441\u043A\u0430\u0437\u0430\u043B\u0430 \u043F\u0440\u0430\u0432\u0434\u0443
+        \u2014 \u0442\u044B. \u0427\u0435\u043C \u0431\u043E\u043B\u044C\u0448\u0435
+        \u043A\u0430\u0440\u0442, \u0442\u0435\u043C \u0431\u043E\u043B\u044C\u0448\u0435
+        \u0443\u0440\u043E\u043D."
+      en: "She played cards and named an animal. \u201CBelieve\u201D \u2014 the cards
+        are discarded unchecked. \u201CDoubt\u201D \u2014 the cards are revealed:
+        if she lied, she takes damage; if not, you do. More cards mean more damage."
+      isPlaceholder: 1
+  - id: tutorialPlayerQuestion
+    text:
+      ru: "\u0422\u044B \u043F\u043E\u0439\u043C\u0430\u043B \u0435\u0451 \u043D\u0430
+        \u043B\u0436\u0438 \u2014 \u0437\u0430 \u044D\u0442\u043E \u043C\u043E\u0436\u043D\u043E
+        \u0437\u0430\u0434\u0430\u0442\u044C \u0435\u0439 \u0432\u043E\u043F\u0440\u043E\u0441."
+      en: "You caught her lying \u2014 now you may ask her a question."
+      isPlaceholder: 1
+  - id: tutorialGirlQuestion
+    text:
+      ru: "\u041E\u043D\u0430 \u043F\u043E\u0439\u043C\u0430\u043B\u0430 \u0442\u0435\u0431\u044F
+        \u2014 \u0442\u0435\u043F\u0435\u0440\u044C \u0432\u043E\u043F\u0440\u043E\u0441
+        \u0437\u0430\u0434\u0430\u0451\u0442 \u043E\u043D\u0430. \u0412\u044B\u0431\u0435\u0440\u0438
+        \u043E\u0442\u0432\u0435\u0442."
+      en: "She caught you \u2014 now she asks. Choose your answer."
+      isPlaceholder: 1
+  placeholderVersion: 2

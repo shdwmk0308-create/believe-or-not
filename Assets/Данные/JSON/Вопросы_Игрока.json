@@ -1,0 +1,329 @@
+{
+    "items": [
+        {
+            "text": {
+                "ru": "Как тебя зовут?",
+                "en": "What's your name?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Сколько тебе лет?",
+                "en": "How old are you?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты давно здесь находишься?",
+                "en": "Have you been here long?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "А мы раньше встречались?",
+                "en": "Have we met before?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "А мы учились в одной школе?",
+                "en": "Did we go to the same school?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Почему ты так хорошо меня знаешь?",
+                "en": "Why do you know me so well?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты любишь читать?",
+                "en": "Do you like reading?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Почему у тебя столько книг?",
+                "en": "Why do you have so many books?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Почему именно Диккенс?",
+                "en": "Why Dickens, of all writers?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Незабудки — твои любимые цветы?",
+                "en": "Are forget-me-nots your favourite flowers?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты всегда была такой разговорчивой?",
+                "en": "Have you always been this talkative?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "У тебя есть друзья?",
+                "en": "Do you have any friends?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь свою семью?",
+                "en": "Do you remember your family?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Ты часто играешь в эту игру?",
+                "en": "Do you play this game often?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Почему не расскажешь мне всё сразу?",
+                "en": "Why won't you just tell me everything?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": false
+        },
+        {
+            "text": {
+                "ru": "Мы были близки?",
+                "en": "Were we close?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Я когда-нибудь делал тебе больно?",
+                "en": "Did I ever hurt you?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты скучала по мне?",
+                "en": "Did you miss me?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Почему ты так хочешь, чтобы я вспомнил тебя?",
+                "en": "Why do you want me to remember you so badly?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты боишься, что я тебя забуду?",
+                "en": "Are you afraid I'll forget you?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Мы когда-нибудь ссорились?",
+                "en": "Did we ever fight?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Обещал тебе что-нибудь?",
+                "en": "Did I promise you anything?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты счастлива?",
+                "en": "Are you happy?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Ты помнишь, как мы познакомились?",
+                "en": "Do you remember how we met?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        },
+        {
+            "text": {
+                "ru": "Что для тебя значит любовь?",
+                "en": "What does love mean to you?",
+                "isPlaceholder": false
+            },
+            "answer": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": true
+            },
+            "personal": true
+        }
+    ]
+}

@@ -1,0 +1,433 @@
+{
+    "intro": [
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "О, проснулся наконец. А то я уже заскучать успела.",
+                "en": "Oh, you're finally awake. I was starting to get bored.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Кто ты?",
+                "en": "Who are you?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "М-м-м… хороший вопрос! Давай пока оставим его без ответа?",
+                "en": "Mm-m… good question! Shall we leave it unanswered for now?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Где я вообще?",
+                "en": "Where am I, anyway?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "В довольно уютном месте, если не считать отсутствия нормального развлечения…поэтому предлагаю сыграть!",
+                "en": "Somewhere rather cosy, apart from the lack of any decent entertainment…so I suggest we play a game!",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Во что сыграть? Ты кто вообще? Что мне это даст?",
+                "en": "Play what? Who are you, anyway? What do I get out of it?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "М…",
+                "en": "Mm…",
+                "isPlaceholder": false
+            },
+            "withNext": true
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ответы, возможно. Ещё больше вопросов…возможно. Уж как повезёт!",
+                "en": "Answers, maybe. Even more questions…maybe. Depends on your luck!",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        }
+    ],
+    "remarks": [
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ты всегда так долго думаешь? Даже завидую немного твоему терпению.",
+                "en": "Do you always think this long? I almost envy your patience.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Кстати, ты довольно предсказуемый. Не знаю, хорошо это или плохо.",
+                "en": "By the way, you're pretty predictable. Not sure if that's good or bad.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Не смотри на меня так, а!",
+                "en": "Don't look at me like that!",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Знаешь, мне нравится эта игра, потому что в ней можно безнаказанно врать!",
+                "en": "You know, I like this game because you can lie and get away with it!",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ты сегодня какой-то особенно молчаливый. Хотя, наверное это даже к лучшему.",
+                "en": "You're especially quiet today. Though maybe that's for the best.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Научись проигрывать!",
+                "en": "Learn how to lose!",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Не переживай, никому не расскажу насколько плохо ты играешь.",
+                "en": "Don't worry, I won't tell anyone how badly you play.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты всегда так много говоришь?",
+                "en": "Do you always talk this much?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Почему ты постоянно улыбаешься?",
+                "en": "Why are you always smiling?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Мне кажется, ты что-то скрываешь.",
+                "en": "I think you're hiding something.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты ведь не случайно эту игру выбрала?",
+                "en": "You didn't pick this game by chance, did you?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты можешь хоть РАЗ ответить нормально?",
+                "en": "Can you give me a straight answer just ONCE?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        }
+    ],
+    "lateRemarks": [
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Слушай, а ты ведь раньше был внимательнее.",
+                "en": "Listen, you used to be more attentive, you know.",
+                "isPlaceholder": false
+            },
+            "withNext": true
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Почему ты говоришь обо мне в прошедшем времени?",
+                "en": "Why do you talk about me in the past tense?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "А если я скажу, что мы уже играли в эту игру? Что тогда?",
+                "en": "And what if I told you we've already played this game? What then?",
+                "isPlaceholder": false
+            },
+            "withNext": true
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты ведь тоже что-то забыла, да?",
+                "en": "You've forgotten something too, haven't you?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ты ведь не собираешься снова меня забывать?",
+                "en": "You're not going to forget me again, are you?",
+                "isPlaceholder": false
+            },
+            "withNext": true
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты…точно хочешь чтобы я вспомнил всё?",
+                "en": "Are you…sure you want me to remember everything?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Знаешь, я иногда думаю, что зря я это все…лучше бы ты вообще ничего не вспоминал.",
+                "en": "You know, sometimes I think I shouldn't have done all this…it would be better if you didn't remember anything at all.",
+                "isPlaceholder": false
+            },
+            "withNext": true
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Хотя нет. Не слушай меня. Я сегодня что-то слишком много болтаю.",
+                "en": "Actually, no. Don't listen to me. I'm talking way too much today.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Мне нравятся незабудки. Иронично, да?",
+                "en": "I like forget-me-nots. Ironic, isn't it?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Мы ведь больше не встретимся после этой игры?",
+                "en": "We won't meet again after this game, will we?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        }
+    ],
+    "finale": [
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Мы умерли?",
+                "en": "Are we dead?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Да.",
+                "en": "Yes.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Давно?",
+                "en": "How long ago?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Не знаю. Здесь время непонятно идет.",
+                "en": "I don't know. Time is strange here.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Почему ты создала именно эту комнату?",
+                "en": "Why did you make this particular room?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ничего я не создавала.",
+                "en": "I didn't make anything.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Тогда откуда здесь все эти книги и цветы?",
+                "en": "Then where did all these books and flowers come from?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Мне откуда знать? Сам наколдовал наверное…",
+                "en": "How should I know? You probably conjured them up yourself…",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Ты действительно любишь Диккенса?",
+                "en": "Do you really love Dickens?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Угу. И что с того?",
+                "en": "Uh-huh. So what?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Здесь очень…очень много его книг. Он столько и не писал вроде.",
+                "en": "There are so…so many of his books here. I don't think he even wrote that many.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ты ведь всегда говорил, что я слишком много читаю.",
+                "en": "You always used to say I read too much.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Я?",
+                "en": "Me?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Ага. Но мне нравилось, когда ты так говорил. Считала за комплимент.",
+                "en": "Uh-huh. But I liked it when you said that. I took it as a compliment.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "none",
+            "text": {
+                "ru": "…",
+                "en": "…",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "girl",
+            "text": {
+                "ru": "Последний вопрос. Ты меня помнишь?",
+                "en": "One last question. Do you remember me?",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        },
+        {
+            "speaker": "player",
+            "text": {
+                "ru": "Кажется да.",
+                "en": "I think so.",
+                "isPlaceholder": false
+            },
+            "withNext": false
+        }
+    ]
+}
